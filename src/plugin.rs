@@ -24,7 +24,7 @@ impl Plugin for PumpkinTimber {
 
     fn metadata(&self) -> PluginMetadata {
         PluginMetadata {
-            name: "Pumpkin Timber".into(),
+            name: "Pumpkin_Timber".into(),
             version: env!("CARGO_PKG_VERSION").into(),
             authors: Vec::new(),
             description: "Fell trees by chopping the bottom log.".into(),
